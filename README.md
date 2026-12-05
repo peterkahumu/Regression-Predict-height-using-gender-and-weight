@@ -68,6 +68,8 @@ The notebook includes:
   3. Gender and weight together.
 - Evaluation of the selected two-feature model using MAE, RMSE, and R².
 - Residual plots and gender-specific error summaries.
+<img width="2764" height="1362" alt="height_weight_gender_comparison" src="https://github.com/user-attachments/assets/14aa5227-ed58-4b35-92c8-930c5e6c5f31" />
+<img width="1173" height="1006" alt="height-weight-by-gender" src="https://github.com/user-attachments/assets/c6e214f5-d6dd-4b89-8319-9d9b2ad90a1a" />
 
 ## Results
 
@@ -78,6 +80,8 @@ The notebook's recorded five-fold cross-validation results on the training porti
 | Gender only | 2.220 | 2.795 | 0.471 |
 | Weight only | 1.173 | 1.470 | 0.853 |
 | Gender + weight | 1.149 | 1.439 | 0.860 |
+
+<img width="2768" height="886" alt="model_comparison" src="https://github.com/user-attachments/assets/0ee55d75-da9e-4c7e-8f35-e99e3bb3d40e" />
 
 The model using both predictors performed best in cross-validation. On the 30% held-out test set, its recorded results were:
 
